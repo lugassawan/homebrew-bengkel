@@ -4,18 +4,18 @@
 class Rembuk < Formula
   desc "Voice-and-whiteboard practice sessions with coding agents"
   homepage "https://github.com/lugassawan/homebrew-bengkel"
-  version "0.2.0"
+  version "0.2.1"
 
   depends_on "whisper.cpp"
 
   on_macos do
     on_arm do
-      url "https://github.com/lugassawan/homebrew-bengkel/releases/download/rembuk/v0.2.0/rembuk_0.2.0_darwin_arm64.tar.gz"
-      sha256 "5e2fe99f520c763b221b6589d6d5cba2cf5dd1f1651f0cfe7bac43626061da70"
+      url "https://github.com/lugassawan/homebrew-bengkel/releases/download/rembuk/v0.2.1/rembuk_0.2.1_darwin_arm64.tar.gz"
+      sha256 "5a56123141a898e13bd034ea38595a1b319b307e8a774f2ad08ce9eb958fc9c2"
     end
     on_intel do
-      url "https://github.com/lugassawan/homebrew-bengkel/releases/download/rembuk/v0.2.0/rembuk_0.2.0_darwin_amd64.tar.gz"
-      sha256 "9c0fdc91d91afa33e3105ddf2de9d1077ed751438a808df069d62cb5a948fa2f"
+      url "https://github.com/lugassawan/homebrew-bengkel/releases/download/rembuk/v0.2.1/rembuk_0.2.1_darwin_amd64.tar.gz"
+      sha256 "84684a4f2059485c1b18c218d437e4832a0a3399642a1b803f336ce9de213cb2"
     end
   end
 
