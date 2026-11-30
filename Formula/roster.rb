@@ -4,16 +4,16 @@
 class Roster < Formula
   desc "Manage and launch coding-agent profiles"
   homepage "https://github.com/lugassawan/homebrew-bengkel"
-  version "0.3.0"
+  version "0.4.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/lugassawan/homebrew-bengkel/releases/download/roster/v0.3.0/roster_0.3.0_darwin_arm64.tar.gz"
-      sha256 "3de0930d9f24930be8ebfdbd99d8151e13a4b179bc1c5e710e205fa80196ae95"
+      url "https://github.com/lugassawan/homebrew-bengkel/releases/download/roster/v0.4.0/roster_0.4.0_darwin_arm64.tar.gz"
+      sha256 "a88dea68f6ff20c2bbef492f69ac97d2e6142dbf7737f026a69016afb6bd6716"
     end
     on_intel do
-      url "https://github.com/lugassawan/homebrew-bengkel/releases/download/roster/v0.3.0/roster_0.3.0_darwin_amd64.tar.gz"
-      sha256 "f21bd8ae291ed62e9a5603e622fda108c03b9d935d9581cafb09c72478a6c0b0"
+      url "https://github.com/lugassawan/homebrew-bengkel/releases/download/roster/v0.4.0/roster_0.4.0_darwin_amd64.tar.gz"
+      sha256 "b97dc92eeadbf9d5660f8e59acd71bfdc4bc87c1f30d7ea6cb6fb0b0bddebcc9"
     end
   end
 
