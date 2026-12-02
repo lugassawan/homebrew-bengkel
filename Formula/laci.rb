@@ -4,16 +4,16 @@
 class Laci < Formula
   desc "Search and edit Google Drive, Docs, Sheets and Slides across several accounts"
   homepage "https://github.com/lugassawan/homebrew-bengkel"
-  version "0.1.0"
+  version "0.2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/lugassawan/homebrew-bengkel/releases/download/laci/v0.1.0/laci_0.1.0_darwin_arm64.tar.gz"
-      sha256 "6cc998670b91effa0c45625d6ef7665c69e2665afaf7b512f2c1cdc2764856ec"
+      url "https://github.com/lugassawan/homebrew-bengkel/releases/download/laci/v0.2.0/laci_0.2.0_darwin_arm64.tar.gz"
+      sha256 "b7c5cf950c88ae5369cf41076a49bbaaa45828d4477dc9fb61014651e529d152"
     end
     on_intel do
-      url "https://github.com/lugassawan/homebrew-bengkel/releases/download/laci/v0.1.0/laci_0.1.0_darwin_amd64.tar.gz"
-      sha256 "eb249954ea9dbe203ddea03cc384648fb7f8a77960c265a81ff781f281c23d0c"
+      url "https://github.com/lugassawan/homebrew-bengkel/releases/download/laci/v0.2.0/laci_0.2.0_darwin_amd64.tar.gz"
+      sha256 "01e38fa312f8dd330c1156330e0e4b3e1193213177073f94a26d9617f0a66498"
     end
   end
 
@@ -23,8 +23,7 @@ class Laci < Formula
 
   def caveats
     <<~EOS
-      laci init needs the Google Cloud CLI: brew install --cask gcloud-cli
-      Then run: laci init
+      Run: laci init
     EOS
   end
 
